@@ -8,7 +8,7 @@
 | Fadhili Mboya         | @fadhili02             |                 |
 | Gnana Varshita Chakka | @gc832        |                 |
 | Kritin Ganesh         | @CactusKritin7220             |                 |
-| Lizeth Fernandez      | @lfern101     |                 |
+| Lizeth Fernandez      | @lfern101     |Project planning, exploratory data analysis, NLP model development and optimization, object extraction improvements, model evaluation, error analysis, documentation, and final presentation.                  |
 | Shiu Wong             | @sueywong             |                 |
 
 ---
