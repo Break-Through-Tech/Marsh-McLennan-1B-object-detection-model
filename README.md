@@ -108,6 +108,11 @@ information, and other injury-related fields.
 | Redacted Narratives | 13,145 | 3.2% |
 | Truncated Narratives | 168 | 0.04% |
 | Near-Empty Narratives | 2 | <0.01% |
+
+### Data Quality Visualization
+
+![Breakdown of Flagged and Unflagged NEISS Injury Reports](images/data_quality.png)
+
 ---
 
 ## 🧹 **Data Cleaning and Preprocessing**
@@ -240,6 +245,10 @@ incorrect predictions.
 | Span Hybrid | 77.6% | 77.6% | 77.6% |
 | Candidate-Rescue Hybrid | 86.7% | 83.1% | **84.8%** |
 | Combined Hybrid | 83.3% | **84.5%** | 83.9% |
+
+### Model Performance Improvements
+
+![November 7 Branch vs. Improved Hybrid](images/model_improvements.png)
 
 ### Key Findings
 
