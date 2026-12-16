@@ -53,7 +53,7 @@ pip install -r requirements.txt
 | Google Sheets | Manual data labeling |
 
 ### Dataset
-Our team is currently using the 2025 CPSC NEISS dataset across all incident locations.
+Our team used the 2025 CPSC NEISS dataset across all incident locations, containing 410,201 emergency department injury records.
 The dataset can be downloaded from:
 https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data 
 
@@ -70,10 +70,9 @@ This script currently creates a column inventory that helps us understand the st
 
 **Describe:**
 
-This project is part of the Break Through Tech AI Studio Fall 2026 program in partnership with Marsh McLennan.
-The goal of the project is to develop an NLP-based system that can read accident or injury descriptions and identify the objects involved in the incident.
-For example, given an injury narrative mentioning a chair, table, ladder, or other product, the system should be able to extract the object and classify it into the appropriate product category.
-Marsh McLennan plans to evaluate the final system using anonymized workers' compensation accident descriptions. The goal is to explore whether NLP and large language model techniques can improve object detection in injury reports and support workplace safety and loss-prevention analysis.
+This project is part of the Break Through Tech AI Studio Fall 2026 program in partnership with Marsh McLennan. 
+
+Our team developed a Natural Language Processing (NLP) system that identifies physical objects involved in accident and injury narratives. The system combines rule-based extraction with machine learning classification to identify relevant objects within unstructured text. For example, given the narrative "Patient fell off a bunk bed and injured their head," the system identifies "bunk bed" as the object involved in the injury. Using the 2025 CPSC NEISS dataset, we explored how automated object extraction could help Marsh McLennan analysts identify recurring hazards, reduce manual review, and support general liability and loss prevention efforts.
 
 ---
 ## 📊 **Exploratory Data Analysis (EDA)**
