@@ -3,13 +3,13 @@
 ### 👥 **Team Members**
 ---
 
-| Name                  | GitHub Handle | Contribution                                                             |
-|-----------------------|---------------|---------------------------------------------------------------------|
-| Fadhili Mboya         | @fadhili02             |                 |
-| Gnana Varshita Chakka | @gc832        |                 |
-| Kritin Ganesh         | @CactusKritin7220             |                 |
-| Lizeth Fernandez      | @lfern101     | Project planning, exploratory data analysis, NLP model development and optimization, object extraction improvements, model evaluation, error analysis, documentation, and final presentation.                  |
-| Shiu Wong             | @sueywong             |                 |
+| Name                  | GitHub Handle 
+|-----------------------|--------------- 
+| Fadhili Mboya         | @fadhili02    
+| Gnana Varshita Chakka | @gc832     
+| Kritin Ganesh         | @CactusKritin7220    
+| Lizeth Fernandez      | @lfern101    
+| Shiu Wong             | @sueywong      
 
 ---
 
@@ -335,10 +335,15 @@ opportunities for loss prevention.
 
 ## 📝 **License**
 
-Specify how your project can be used by others. Choose an appropriate license and link it here (e.g., MIT, Apache 2.0). Make sure your Challenge Advisor approves of the selected license type. 
+Copyright (c) 2026 Marsh McLennan 1B Team, Break Through Tech AI Studio.
+All rights reserved.
 
-**Example:**
-This project is licensed under the MIT License.
+This code is shared for review and evaluation as part of the Break Through Tech
+AI Studio program. It may not be copied, modified, or redistributed without
+written permission from the authors.
+
+The NEISS data used in this project is published by the U.S. Consumer Product
+Safety Commission and is not included in this repositor
 
 ---
 
